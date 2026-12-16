@@ -185,6 +185,7 @@
 [Bit](https://github.com/teambit/bit) [![Repo Star](https://img.shields.io/github/stars/teambit/bit.svg?label=&style=social)](https://github.com/teambit/bit) — End-to-end component sharing and management. It takes care of component development and publishing in your library (automatic dependency resolution, versioning etc), making each of them individually useful to consume and develop anywhere, so teams can manage and share components at scale.
 
 [Payload Components](https://www.payload-components.xyz) [![Repo Star](https://img.shields.io/github/stars/Ducksss/payload-components.svg?label=&style=social)](https://github.com/Ducksss/payload-components) — MIT registry and CLI for installing typed Payload CMS blocks into Payload v3 + Next.js projects as owned source with collection, renderer, types, and admin import-map wiring.
+[Everyone's Design](https://everyonesdesign.pages.dev/) [![Repo Star](https://img.shields.io/github/stars/flffkaos-pixel/everyone-s-design.svg?label=&style=social)](https://github.com/flffkaos-pixel/everyone-s-design) — Generates a Tailwind preset, a typed React theme and component CSS from 76 measured brand design systems, and publishes each one as a shadcn/ui registry item
 
 [react-sketchapp](http://airbnb.io/react-sketchapp/) [![Repo Star](https://img.shields.io/github/stars/airbnb/react-sketchapp.svg?label=&style=social)](https://github.com/airbnb/react-sketchapp) — render React components to Sketch; tailor-made for design systems
 
