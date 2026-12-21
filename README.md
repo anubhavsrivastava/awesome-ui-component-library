@@ -80,6 +80,7 @@
 - [FYNDIQ-UI](http://developers.fyndiq.com/fyndiq-ui) [![Repo Star](https://img.shields.io/github/stars/fyndiq/fyndiq-ui.svg?label=&style=social)](https://github.com/fyndiq/fyndiq-ui) - Library of reusable web frontend components for Fyndiq
 - [Gestalt](https://pinterest.github.io/gestalt/) [![Repo Star](https://img.shields.io/github/stars/pinterest/gestalt.svg?label=&style=social)](https://github.com/pinterest/gestalt) - A set of React UI components that supports Pinterest’s design language.
 - [Goozz UI](https://www.goozz.io/) [![Repo Star](https://img.shields.io/github/stars/goozz-ui/goozz-ui.svg?label=&style=social)](https://github.com/goozz-ui/goozz-ui) - Playful, toy-like React components for shadcn/ui on Radix UI, in 2D, 3D, VR and AR, with five palettes and three materials (Paper, Plastic, Liquid Glass)
+- [Glacia](https://glacia.binyamfeyissa.dev/) [![Repo Star](https://img.shields.io/github/stars/binyamfeyissa/glacia.svg?label=&style=social)](https://github.com/binyamfeyissa/glacia) - Open-source Liquid Glass components for React with real optical refraction in every browser, 100 web components you copy and own, plus 47 React Native components, with docs in 11 languages (MIT; paid templates are separate).
 - [GovUK React](https://govuk-react.github.io/govuk-react/) [![Repo Star](https://img.shields.io/github/stars/govuk-react/govuk-react.svg?label=&style=social)](https://github.com/govuk-react/govuk-react/) - An implementation of the GOV.UK Design System in React using CSSinJS using Object notation (with styled-components).
 - [Grommet](https://v2.grommet.io/) [![Repo Star](https://img.shields.io/github/stars/grommet/grommet.svg?label=&style=social)](https://github.com/grommet/grommet) - React-based framework that provides accessibility, modularity, responsiveness, and theming.
 - [Gumdrops](https://gumdrops.gumgum.com/) [![Repo Star](https://img.shields.io/github/stars/gumgum/gumdrops.svg?label=&style=social)](https://github.com/gumgum/gumdrops) - GumGum's React Reusable Component Library
@@ -178,6 +179,7 @@
 - [Styled Icons](https://styled-icons.js.org/) [![Repo Star](https://img.shields.io/github/stars/jacobwgillespie/styled-icons.svg?label=&style=social)](https://github.com/jacobwgillespie/styled-icons) - Font Awesome, Feather, Material Design, and Octicons icon packs as Styled Components
 - `[Paid]` [ag-grid](https://www.ag-grid.com/) - Cross platform components for Grid/Tables
 - `[Paid]` [Get Data Den](https://getdataden.com/) - Plugin that extends your projects functionality with a table component
+- `[Paid]` [Jspreadsheet](https://jspreadsheet.com/) - Excel-like spreadsheet component with formulas, validations and copy/paste from Excel for React, Vue and vanilla JS
 - `[Paid]` [react-datatable](https://react-datatable.com/docs?utm_source=github&utm_medium=repository&utm_campaign=3rdcom265) - Source-licensed datatable kit on TanStack Table with Radix-style primitives and Tailwind; filters, grouping, views, virtualization, and client or server loading modes.
 
 ### Tools
@@ -185,6 +187,7 @@
 [Bit](https://github.com/teambit/bit) [![Repo Star](https://img.shields.io/github/stars/teambit/bit.svg?label=&style=social)](https://github.com/teambit/bit) — End-to-end component sharing and management. It takes care of component development and publishing in your library (automatic dependency resolution, versioning etc), making each of them individually useful to consume and develop anywhere, so teams can manage and share components at scale.
 
 [Payload Components](https://www.payload-components.xyz) [![Repo Star](https://img.shields.io/github/stars/Ducksss/payload-components.svg?label=&style=social)](https://github.com/Ducksss/payload-components) — MIT registry and CLI for installing typed Payload CMS blocks into Payload v3 + Next.js projects as owned source with collection, renderer, types, and admin import-map wiring.
+[Everyone's Design](https://everyonesdesign.pages.dev/) [![Repo Star](https://img.shields.io/github/stars/flffkaos-pixel/everyone-s-design.svg?label=&style=social)](https://github.com/flffkaos-pixel/everyone-s-design) — Generates a Tailwind preset, a typed React theme and component CSS from 76 measured brand design systems, and publishes each one as a shadcn/ui registry item
 
 [react-sketchapp](http://airbnb.io/react-sketchapp/) [![Repo Star](https://img.shields.io/github/stars/airbnb/react-sketchapp.svg?label=&style=social)](https://github.com/airbnb/react-sketchapp) — render React components to Sketch; tailor-made for design systems
 
