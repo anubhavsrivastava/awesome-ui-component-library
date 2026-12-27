@@ -436,6 +436,7 @@
 - [Scott Ohara's a11y components](https://github.com/scottaohara/accessible_components) — Listing of accessible components & patterns.
 - [Deque Cauldron](https://pattern-library.dequelabs.com/) — A fullyaccessibleHTML, CSS, and Javascript front-end framework for creating web and mobile applications.
 - [Riffle](https://github.com/reactivepixels/riffle) - A headless, accessible cycling card stack (WAI-ARIA carousel pattern) for vanilla JS, React and Vue.
+- [kaiten-scroller](https://github.com/tompenguin/kaiten-scroller) [![Repo Star](https://img.shields.io/github/stars/tompenguin/kaiten-scroller.svg?label=&style=social)](https://github.com/tompenguin/kaiten-scroller) - A headless, zero-dependency looping carousel built on native scroll and scroll-snap, with accessibility features such as inert clones and reduced-motion support.
 
 ---
 
