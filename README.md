@@ -344,6 +344,7 @@
 - [Tailwindadmin](https://tailwind-admin.com/angular/components) [![Repo Star](https://img.shields.io/github/stars/Tailwind-Admin/free-tailwind-admin-dashboard-template.svg?label=&style=social)](https://github.com/Tailwind-Admin/free-tailwind-admin-dashboard-template) - Accessible Angular Component Primitives (that also work with Next.js, React, and Vuejs).
 - `[Paid]`[Essential JS 2 for Angular by Syncfusion](https://www.syncfusion.com/angular-ui-components) - Over 60 high-performance, lightweight, modular, and responsive UI components for Angular.
 - [NG Particles](https://github.com/matteobruni/tsparticles) - Angular component for easily add fully customizable particles animations to websites and web applications
+- [Daffodil Design](https://next.daff.io/docs/design) [![Repo Star](https://img.shields.io/github/stars/graycoreio/daffodil.svg?label=&style=social)](https://github.com/graycoreio/daffodil) - Open-source Angular design system with ~50 accessible, themeable components and composable behaviors for building ecommerce storefronts.
 
 ### Special use case libraries
 
