@@ -65,6 +65,7 @@
 - [Buttercup UI](https://buttercup.pw/) [![Repo Star](https://img.shields.io/github/stars/buttercup/ui.svg?label=&style=social)](https://github.com/buttercup/ui) - React UI Components used in Buttercup products
 - [Carbon](http://react.carbondesignsystem.com) [![Repo Star](https://img.shields.io/github/stars/IBM/carbon-components-react.svg?label=&style=social)](https://github.com/IBM/carbon-components-react) - React components according to IBM’s [Carbon design system](http://carbondesignsystem.com/)
 - [Canvas](https://canvas.hubspot.com/components) - HubSpot Canvas is the design system that HubSpot uses to build products.
+- [Casulo](https://github.com/PDvSilva/casulo) [![Repo Star](https://img.shields.io/github/stars/PDvSilva/casulo.svg?label=&style=social)](https://github.com/PDvSilva/casulo) - 158 free MIT UI components in plain HTML and React, available to coding agents through a local MCP server.
 - [cf-design](https://cloudflare.github.io/cf-ui) [![Repo Star](https://img.shields.io/github/stars/cloudflare/cf-ui.svg?label=&style=social)](https://github.com/cloudflare/cf-ui) - Cloudflare UI Framework
 - [chakra-ui](https://chakra-ui.com/) [![Repo Star](https://img.shields.io/github/stars/chakra-ui/chakra-ui.svg?label=&style=social)](https://github.com/chakra-ui/chakra-ui) - Modular & Accessible UI Components for your React Applications
 - [Cosmos](https://auth0-cosmos.now.sh) [![Repo Star](https://img.shields.io/github/stars/auth0/cosmos.svg?label=&style=social)](https://github.com/auth0/cosmos) - Component library for Auth0 Design System
